@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/DurgaM/static/css/main.b312474f.css",
+    "main.js": "/DurgaM/static/js/main.1818c9c3.js",
+    "static/js/488.9d84e7e6.chunk.js": "/DurgaM/static/js/488.9d84e7e6.chunk.js",
+    "index.html": "/DurgaM/index.html",
+    "main.b312474f.css.map": "/DurgaM/static/css/main.b312474f.css.map",
+    "main.1818c9c3.js.map": "/DurgaM/static/js/main.1818c9c3.js.map",
+    "488.9d84e7e6.chunk.js.map": "/DurgaM/static/js/488.9d84e7e6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b312474f.css",
+    "static/js/main.1818c9c3.js"
+  ]
+}
